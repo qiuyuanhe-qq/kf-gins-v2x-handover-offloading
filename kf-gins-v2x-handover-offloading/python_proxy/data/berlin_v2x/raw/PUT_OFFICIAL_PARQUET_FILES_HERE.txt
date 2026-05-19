@@ -1,0 +1,2 @@
+Place official Berlin V2X cellular_dataframe.parquet and sidelink_dataframe.parquet here.
+These official data files are not redistributed in this code package.

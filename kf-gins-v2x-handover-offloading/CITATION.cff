@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code package, please cite the associated paper and this repository."
+title: "KF-GINS-Aided Handover-Safe Offloading for V2X Edge Networks: Trace-Driven Controller-Side Replay Package"
+version: "v24-clean-github"
+date-released: "2026-05-18"
+license: MIT
+authors:
+  - family-names: Qiu
+    given-names: Yuanhe
+    affiliation: "Macau University of Science and Technology"
+    email: qiuyuanhe@gmail.com
+  - family-names: Li
+    given-names: Dagang
+    affiliation: "Macau University of Science and Technology"
+    email: dgli@must.edu.mo
+preferred-citation:
+  type: article
+  title: "KF-GINS-Aided Handover-Safe Offloading for V2X Edge Networks"
+  authors:
+    - family-names: Qiu
+      given-names: Yuanhe
+    - family-names: Li
+      given-names: Dagang
+  journal: "IEEE Networking Letters"
+  year: 2026
+  notes: "Manuscript under submission; update this record with DOI, volume, issue, and pages after publication."
+repository-code: "https://github.com/<your-org>/<your-repo>"
